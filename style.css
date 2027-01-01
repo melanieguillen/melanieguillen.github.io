@@ -1144,6 +1144,15 @@ a:hover {
   line-height: 1.45;
 }
 
+.lab-gallery__item--wide {
+  flex-basis: calc((100% - 2.4rem) / 3 * 2 + 1.2rem);
+}
+
+.lab-gallery__item--wide img {
+  aspect-ratio: 700 / 426;
+  object-position: 30% center;
+}
+
 .section .tag-list--small {
   gap: 0.35rem;
   margin: 0.55rem 0 0;
@@ -1255,6 +1264,14 @@ a:hover {
 
   .lab-gallery__item {
     flex-basis: calc((100% - 1.2rem) / 2);
+  }
+
+  .lab-gallery__item--wide {
+    flex-basis: 100%;
+  }
+
+  .lab-gallery__item--wide img {
+    aspect-ratio: 3 / 2;
   }
 
   .about-section__figure img {
