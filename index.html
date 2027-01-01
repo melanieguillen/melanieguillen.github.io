@@ -109,14 +109,30 @@
   <main class="page">
       <div class="site-view is-active" id="home" data-site-view="home">
         <section class="section home-profile" id="about">
-          <figure class="home-profile__portrait">
-            <img
-              src="assets/profile.jpeg"
-              alt="Portrait of Melanie Guillén Soler"
-              width="356"
-              height="484"
-            />
-          </figure>
+          <div class="home-profile__media">
+            <figure class="home-profile__portrait">
+              <img
+                src="assets/profile.jpeg"
+                alt="Portrait of Melanie Guillén Soler"
+                width="356"
+                height="484"
+              />
+            </figure>
+            <ul class="profile-stats" aria-label="Profile overview">
+              <li>
+                <span class="profile-stats__value" data-years-since="2017-06-01">10</span>
+                <span class="profile-stats__label">years of research in chemistry</span>
+              </li>
+              <li>
+                <span class="profile-stats__value">5</span>
+                <span class="profile-stats__label">research laboratories</span>
+              </li>
+              <li>
+                <span class="profile-stats__value" data-count-publications>12+</span>
+                <span class="profile-stats__label">published papers</span>
+              </li>
+            </ul>
+          </div>
           <div class="home-profile__copy">
             <p class="section-kicker">Research profile</p>
             <h2>Digital chemistry, automation, and electrochemical discovery</h2>
@@ -142,35 +158,44 @@
           </div>
         </section>
 
-        <section class="section text-section" id="track-record">
-          <h2>About Me</h2>
-          <p>
-            My career has strategically built an interdisciplinary profile at the forefront of digital
-            chemistry, integrating materials science, electrocatalysis, chemical automation, and AI for
-            sustainable energy discovery. I specialize in the development of automated platforms for
-            the controlled stimulus of electro- and photochemistry, utilizing integrated analytical
-            feedback to drive autonomous discovery.
-          </p>
-          <p>
-            During my PhD, I pioneered automated in-situ analysis to understand complex electrochemical
-            processes at nanointerfaces, leading to a real-time gas monitoring device and a granted
-            patent. I also designed an in-flow electrochemical cell for the ALBA synchrotron enabling
-            real-time electrocatalysis and XANES measurements, complemented by Raman, X-ray spectroscopy
-            and confocal microscopy studies.
-          </p>
-          <p>
-            My postdoctoral work at the University of Glasgow expanded into digital chemistry with the
-            ElectroChemputer, the first universal framework for programmable electrosynthesis. Since
-            September 2024, I have served as Postdoctoral Researcher and Team Leader of the Chemputer
-            Reactivity Team in the Cronin Group. In this leadership role, I manage
-            multidisciplinary projects focused on advancing reactivity and chemical discovery through
-            robotics.
-          </p>
-          <p>
-            Outside the lab, I enjoy bringing science to life through illustration, video editing, and
-            3D modelling. Some of my artwork has even made it onto the front covers of scientific
-            journals.
-          </p>
+        <section class="section about-section" id="track-record">
+          <div class="about-section__text">
+            <h2>About Me</h2>
+            <p>
+              My career has strategically built an interdisciplinary profile at the forefront of digital
+              chemistry, integrating materials science, electrocatalysis, chemical automation, and AI for
+              sustainable energy discovery. I specialize in the development of automated platforms for
+              the controlled stimulus of electro- and photochemistry, utilizing integrated analytical
+              feedback to drive autonomous discovery.
+            </p>
+            <p>
+              My postdoctoral work at the University of Glasgow expanded into digital chemistry, focusing
+              on the development of automated synthesis platforms for the synthesis and analysis of
+              complex chemistry. Since September 2024, I have led the Chemputer Reactivity Team in the
+              Cronin Group, managing multidisciplinary projects aimed at advancing reactivity and
+              chemical discovery through robotics. I also teach Inorganic Chemistry at the School of
+              Chemistry, University of Glasgow.
+            </p>
+            <p>
+              During my PhD, I pioneered automated in-situ analysis to understand complex electrochemical
+              processes at nanointerfaces, leading to a real-time gas monitoring device. I also designed an in-flow electrochemical cell for the ALBA synchrotron enabling
+              real-time electrocatalysis and XANES measurements, complemented by Raman, X-ray spectroscopy
+              and confocal microscopy studies.
+            </p>
+            <p>
+              Outside the lab, I enjoy bringing science to life through illustration, video editing, and
+              3D modelling.
+            </p>
+          </div>
+          <figure class="about-section__figure">
+            <img
+              src="assets/illustrations/research-interests.svg"
+              alt="Diagram of my research interests: digital chemistry, lab automation, in-situ monitoring, electrochemistry, photochemistry, organic synthesis and materials science, linked around programmable chemical discovery"
+              width="480"
+              height="472"
+              loading="lazy"
+            />
+          </figure>
         </section>
 
         <section class="section">

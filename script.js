@@ -289,6 +289,28 @@ if (yearNode) {
   yearNode.textContent = new Date().getFullYear();
 }
 
+// Profile overview: years since the first research post (to the nearest year), and the
+// number of entries in the "Published Research" list. The numbers in the HTML are the fallback.
+const yearsNode = document.querySelector("[data-years-since]");
+if (yearsNode) {
+  const [startYear, startMonth, startDay] = yearsNode.dataset.yearsSince.split("-").map(Number);
+  const start = Date.UTC(startYear, startMonth - 1, startDay);
+  const years = Math.round((Date.now() - start) / (365.25 * 24 * 60 * 60 * 1000));
+  if (years > 0) {
+    yearsNode.textContent = String(years);
+  }
+}
+
+const publicationsNode = document.querySelector("[data-count-publications]");
+if (publicationsNode) {
+  const count = document.querySelectorAll(
+    "#publications .publication-list:not(.publication-list--preprints) > .publication-item"
+  ).length;
+  if (count > 0) {
+    publicationsNode.textContent = `${count}+`;
+  }
+}
+
 window.addEventListener("resize", () => {
   if (window.innerWidth > 1100) {
     closeMenu();

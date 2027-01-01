@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 472" width="480" height="472" role="img" aria-labelledby="ri-title ri-desc">
+  <title id="ri-title">Research interests</title>
+  <desc id="ri-desc">Seven research areas, digital chemistry, lab automation, in-situ monitoring, electrochemistry, photochemistry, organic synthesis, materials science, linked in a ring around programmable chemical discovery.</desc>
+  <defs>
+    <filter id="ri-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#584836" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- bonds: the ring through the research areas and the spokes to the centre -->
+  <g fill="none" stroke="#cdbfae" stroke-width="3" stroke-linecap="round">
+    <circle cx="240" cy="244" r="176"/>
+    <line x1="240" y1="244" x2="240.0" y2="68.0"/>
+    <line x1="240" y1="244" x2="377.6" y2="134.3"/>
+    <line x1="240" y1="244" x2="411.6" y2="283.2"/>
+    <line x1="240" y1="244" x2="316.4" y2="402.6"/>
+    <line x1="240" y1="244" x2="163.6" y2="402.6"/>
+    <line x1="240" y1="244" x2="68.4" y2="283.2"/>
+    <line x1="240" y1="244" x2="102.4" y2="134.3"/>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#26232b" text-anchor="middle">
+    <!-- Digital chemistry -->
+    <g transform="translate(240.0 68.0)">
+      <circle r="55" fill="#e4eaf2" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+      <g transform="translate(0 -17)"><g fill="none" stroke="#315f8d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-8 -7.5 L-15.5 0 L-8 7.5"/><path d="M8 -7.5 L15.5 0 L8 7.5"/><path d="M3.8 -10.5 L-3.8 10.5"/></g></g>
+      <text y="13">Digital</text>
+      <text y="29">chemistry</text>
+    </g>
+
+    <!-- Lab automation -->
+    <g transform="translate(377.6 134.3)">
+      <circle r="55" fill="#e7e3ef" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+      <g transform="translate(0 -17)"><g fill="none" stroke="#4b3f72" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-14 12 H6"/><rect x="-9.5" y="6.5" width="10.5" height="5.5" rx="1.4" fill="#4b3f72" stroke="none"/>
+        <path d="M-4.2 6.5 L-7.5 -4.5"/><path d="M-7.5 -4.5 L7.5 -9.5"/><path d="M7.5 -9.5 L13 -13"/><path d="M7.5 -9.5 L13 -5"/>
+        <circle cx="-7.5" cy="-4.5" r="2.6" fill="#4b3f72" stroke="none"/><circle cx="7.5" cy="-9.5" r="2.6" fill="#4b3f72" stroke="none"/></g></g>
+      <text y="13">Lab</text>
+      <text y="29">automation</text>
+    </g>
+
+    <!-- In-situ monitoring -->
+    <g transform="translate(411.6 283.2)">
+      <circle r="55" fill="#dcecea" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+      <g transform="translate(0 -17)"><g fill="none" stroke="#2e7d7a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-17 9 H-11 L-8 1 L-5 9 H-1.5 L2 -12 L5.5 9 H9 L11.5 3.5 L14 9 H17"/></g></g>
+      <text y="13">In-situ</text>
+      <text y="29">monitoring</text>
+    </g>
+
+    <!-- Electrochemistry -->
+    <g transform="translate(316.4 402.6)">
+      <circle r="55" fill="#f5ecd6" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+      <g transform="translate(0 -17)"><path d="M3 -13.5 L-7.5 2 L-1 2 L-4 13.5 L7.5 -3 L1 -3 Z" fill="#c99a2e" stroke="#a97b1c" stroke-width="1.3" stroke-linejoin="round"/></g>
+      <text y="13">Electro-</text>
+      <text y="29">chemistry</text>
+    </g>
+
+    <!-- Photochemistry -->
+    <g transform="translate(163.6 402.6)">
+      <circle r="55" fill="#f7e2d8" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+      <g transform="translate(0 -17)"><g stroke="#c8613d" stroke-width="2.4" stroke-linecap="round"><circle r="5.5" fill="#c8613d" stroke="none"/><path d="M8.50 0.00 L13.00 0.00"/><path d="M6.01 6.01 L9.19 9.19"/><path d="M0.00 8.50 L0.00 13.00"/><path d="M-6.01 6.01 L-9.19 9.19"/><path d="M-8.50 0.00 L-13.00 0.00"/><path d="M-6.01 -6.01 L-9.19 -9.19"/><path d="M-0.00 -8.50 L-0.00 -13.00"/><path d="M6.01 -6.01 L9.19 -9.19"/></g></g>
+      <text y="13">Photo-</text>
+      <text y="29">chemistry</text>
+    </g>
+
+    <!-- Organic synthesis -->
+    <g transform="translate(68.4 283.2)">
+      <circle r="55" fill="#f2e8dd" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+      <g transform="translate(0 -17)"><g fill="none" stroke="#9b7352" stroke-width="2.6" stroke-linejoin="round">
+        <path d="M0 -12 L10.4 -6 L10.4 6 L0 12 L-10.4 6 L-10.4 -6 Z"/><circle r="5.8"/></g></g>
+      <text y="13">Organic</text>
+      <text y="29">synthesis</text>
+    </g>
+
+    <!-- Materials science -->
+    <g transform="translate(102.4 134.3)">
+      <circle r="55" fill="#e3ece7" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+      <g transform="translate(0 -17)"><g fill="none" stroke="#4f7a66" stroke-width="2.3" stroke-linejoin="round">
+        <path d="M-5.4 -11 L0 -7.85 L0 -1.6 L-5.4 1.55 L-10.8 -1.6 L-10.8 -7.85 Z"/>
+        <path d="M5.4 -11 L10.8 -7.85 L10.8 -1.6 L5.4 1.55 L0 -1.6 L0 -7.85 Z"/>
+        <path d="M0 -1.6 L5.4 1.55 L5.4 7.8 L0 10.95 L-5.4 7.8 L-5.4 1.55 Z"/></g></g>
+      <text y="13">Materials</text>
+      <text y="29">science</text>
+    </g>
+
+  </g>
+
+  <!-- centre -->
+  <circle cx="240" cy="244" r="72" fill="#211a35" stroke="#ffffff" stroke-width="4" filter="url(#ri-shadow)"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="16.5" fill="#ffffff" text-anchor="middle">
+    <text x="240" y="229">Programmable</text>
+    <text x="240" y="249">chemical</text>
+    <text x="240" y="269">discovery</text>
+  </g>
+</svg>
