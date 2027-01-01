@@ -1532,82 +1532,195 @@ Looking forward to stating in touch with everyone I met and continuing these val
 
       <div class="site-view" id="projects" data-site-view="projects" hidden>
         <section class="section" id="research">
-          <h2>Research</h2>
-          <p>
+          <p class="section-kicker">Research</p>
+          <h2>Research themes</h2>
+          <p class="section-intro research-intro">
             My research connects digital chemistry, robotic experimentation, electrochemical methods,
             and materials discovery. I am interested in systems where hardware, chemical reactivity,
             analytical feedback, and algorithmic decision-making can be treated as one programmable
             experimental workflow.
           </p>
-          <ul>
-            <li>Programmable electrochemistry and electro-photo-chemical platforms</li>
-            <li>Robotic workflows for reproducible chemical synthesis and analysis</li>
-            <li>Polyoxometalate materials, electrocatalysis, and energy-related chemistry</li>
-            <li>Data-rich experimental design for automated discovery</li>
-          </ul>
+          <div class="theme-grid">
+            <article class="theme-card theme-card--code">
+              <span class="theme-card__icon" aria-hidden="true">
+                <svg viewBox="-20 -20 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M-8 -7.5 L-15.5 0 L-8 7.5" />
+                  <path d="M8 -7.5 L15.5 0 L8 7.5" />
+                  <path d="M3.8 -10.5 L-3.8 10.5" />
+                </svg>
+              </span>
+              <h3>Programmable chemistry</h3>
+              <p>
+                Chemical procedures written as code (XDL) and run on robotic platforms, so experiments
+                can be repeated and shared.
+              </p>
+            </article>
+            <article class="theme-card theme-card--electro">
+              <span class="theme-card__icon" aria-hidden="true">
+                <svg viewBox="-20 -20 40 40" width="30" height="30">
+                  <path d="M-3 -14 L-13 1 L-7 1 L-9.5 13 L1.5 -3 L-4.5 -3 Z" fill="#c99a2e" stroke="#a97b1c" stroke-width="1.2" stroke-linejoin="round" />
+                  <g stroke="#c8613d" stroke-width="2" stroke-linecap="round">
+                    <circle cx="9.5" cy="-6" r="3.6" fill="#c8613d" stroke="none" />
+                    <path d="M9.5 -13 V-11" />
+                    <path d="M9.5 -1 V1" />
+                    <path d="M16.5 -6 H14.5" />
+                    <path d="M4.5 -6 H2.5" />
+                    <path d="M14.5 -11 L13 -9.5" />
+                    <path d="M14.5 -1 L13 -2.5" />
+                  </g>
+                </svg>
+              </span>
+              <h3>Electro- and photochemistry</h3>
+              <p>
+                Electrochemical and electrophotochemical platforms that control current, potential and
+                light during organic synthesis.
+              </p>
+            </article>
+            <article class="theme-card theme-card--materials">
+              <span class="theme-card__icon" aria-hidden="true">
+                <svg viewBox="-20 -20 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round">
+                  <path d="M-5.4 -11 L0 -7.85 L0 -1.6 L-5.4 1.55 L-10.8 -1.6 L-10.8 -7.85 Z" />
+                  <path d="M5.4 -11 L10.8 -7.85 L10.8 -1.6 L5.4 1.55 L0 -1.6 L0 -7.85 Z" />
+                  <path d="M0 -1.6 L5.4 1.55 L5.4 7.8 L0 10.95 L-5.4 7.8 L-5.4 1.55 Z" />
+                </svg>
+              </span>
+              <h3>Catalyst materials</h3>
+              <p>
+                Polyoxometalates and metal nanoparticles on carbon nanomaterials for water splitting,
+                oxygen reduction and urea electrolysis.
+              </p>
+            </article>
+            <article class="theme-card theme-card--analysis">
+              <span class="theme-card__icon" aria-hidden="true">
+                <svg viewBox="-20 -20 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M-17 9 H-11 L-8 1 L-5 9 H-1.5 L2 -12 L5.5 9 H9 L11.5 3.5 L14 9 H17" />
+                </svg>
+              </span>
+              <h3>Real-time analysis</h3>
+              <p>
+                On-line NMR, UV-Vis, LC-MS and cyclic voltammetry that tell the platform when a
+                reaction is complete, and give complete data sets for automated discovery.
+              </p>
+            </article>
+          </div>
         </section>
 
-        <section class="section">
-          <h2>Projects</h2>
-          <p>
-            Selected project pages, data, and code repositories will be added here. Current public
-            resources are available through my
-            <a href="https://github.com/melanieguillen" target="_blank" rel="noopener noreferrer">GitHub profile</a>.
-          </p>
-          <img
-            class="projects-photo"
-            src="assets/projects/robotic-laboratory.jpeg"
-            alt="Melanie Guillén Soler working alongside a robotic laboratory platform"
-            width="962"
-            height="818"
-            loading="lazy"
-          />
-          <div class="projects-gallery" aria-label="Project and laboratory photographs">
+        <section class="section featured-project" id="featured-project">
+          <figure class="featured-project__media">
             <img
-              class="projects-gallery__item"
-              src="assets/projects/electrochemputer-platform.jpeg"
-              alt="Automated electrochemical platform with parallel reaction vessels"
-              width="360"
-              height="480"
-              loading="lazy"
-            />
-            <img
-              class="projects-gallery__item"
               src="assets/projects/electrophotochemical-cell.jpeg"
-              alt="Illuminated electrochemical cell with electrodes and integrated sensors"
+              alt="The ElectroPhotoChemputer reactor lit by its LED ring, with electrodes and sensors"
               width="768"
               height="1024"
               loading="lazy"
             />
-            <img
-              class="projects-gallery__item"
-              src="assets/projects/automated-chemistry-bench.jpeg"
-              alt="Automated chemistry platform with reactors, pumps, and analytical equipment"
-              width="1024"
-              height="768"
-              loading="lazy"
-            />
-            <video
-              class="projects-gallery__item"
-              controls
-              playsinline
-              preload="metadata"
-              poster="assets/projects/electrochemputer-demo-poster.jpg"
-              width="1080"
-              height="1920"
-              aria-label="Video of an electrophotochemical reactor operating under illumination"
-            >
-              <source src="assets/projects/electrochemputer-demo-web.mp4" type="video/mp4" />
-              Your browser does not support embedded video.
-            </video>
-            <img
-              class="projects-gallery__item"
-              src="assets/projects/acs-fall-2025-team.jpeg"
-              alt="Chemistry researchers at the ACS Fall 2025 meeting in Washington, DC"
-              width="665"
-              height="1182"
-              loading="lazy"
-            />
+          </figure>
+          <div class="featured-project__copy">
+            <p class="section-kicker">Featured project</p>
+            <h2>Programming electrophotochemical selectivity</h2>
+            <p>
+              The ElectroPhotoChemputer runs light and electricity from one chemical program (XDL) and
+              reads the reaction while it runs. Synchronized 457 nm light and rapid alternating-polarity
+              electrolysis favour the C3-formylation of indoles with glyoxylic acid over the competing
+              thermal dimerization, and UV-Vis and cyclic voltammetry feedback stop each reaction at the
+              right time.
+            </p>
+            <ul class="featured-project__stats">
+              <li><span class="featured-project__value">78.7%</span> isolated yield</li>
+              <li><span class="featured-project__value">45–81%</span> across the substrate scope</li>
+              <li><span class="featured-project__value">9 g</span> preparative scale</li>
+            </ul>
+            <ul class="tag-list" aria-label="Methods">
+              <li>Electrophotochemistry</li>
+              <li>XDL</li>
+              <li>UV-Vis</li>
+              <li>Cyclic voltammetry</li>
+              <li>Feedback control</li>
+            </ul>
+            <div class="button-row">
+              <a class="button" href="https://doi.org/10.26434/chemrxiv.15005910/v1" target="_blank" rel="noopener noreferrer">
+                Read the preprint
+              </a>
+              <a class="button button--ghost" href="#lab-video">Watch the reactor</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="in-the-lab">
+          <h2>In the lab</h2>
+          <div class="lab-gallery">
+            <figure class="lab-gallery__item">
+              <img
+                src="assets/projects/robotic-laboratory.jpeg"
+                alt="Melanie Guillén Soler working on a robotic platform with a collaborative robot arm"
+                width="962"
+                height="818"
+                loading="lazy"
+              />
+              <figcaption>A self-driving lab for materials discovery, with a collaborative robot arm for moving vials.</figcaption>
+              <ul class="tag-list tag-list--small" aria-label="Topics">
+                <li>Self-driving lab</li>
+                <li>Materials discovery</li>
+                <li>Robotics</li>
+              </ul>
+            </figure>
+            <figure class="lab-gallery__item">
+              <img
+                src="assets/projects/electrochemputer-platform.jpeg"
+                alt="The Nanobot platform, with pumps and valves above two Geneva wheels of vials"
+                width="360"
+                height="480"
+                loading="lazy"
+              />
+              <figcaption>The Nanobot: two Geneva wheels of vials for the automated discovery of nanoparticles.</figcaption>
+              <ul class="tag-list tag-list--small" aria-label="Topics">
+                <li>Nanoparticles</li>
+                <li>Automated discovery</li>
+                <li>UV-Vis</li>
+                <li>pH control</li>
+              </ul>
+            </figure>
+            <figure class="lab-gallery__item" id="lab-video">
+              <video
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/projects/electrochemputer-demo-poster.jpg"
+                width="1080"
+                height="1920"
+                aria-label="Video of the electrophotochemical reactor applying voltage and light at gram scale"
+              >
+                <source src="assets/projects/electrochemputer-demo-web.mp4" type="video/mp4" />
+                Your browser does not support embedded video.
+              </video>
+              <figcaption>Synchronized application and analysis of voltage and light at gram scale.</figcaption>
+              <ul class="tag-list tag-list--small" aria-label="Topics">
+                <li>Electrophotochemistry</li>
+                <li>Light–voltage synchronization</li>
+                <li>Gram scale</li>
+                <li>Real-time analysis</li>
+              </ul>
+            </figure>
+            <figure class="lab-gallery__item">
+              <img
+                src="assets/projects/automated-chemistry-bench.jpeg"
+                alt="Automated chemistry platform with reactors, pumps, and analytical equipment"
+                width="1024"
+                height="768"
+                loading="lazy"
+              />
+              <figcaption>Automated chemistry bench with reactors, pumps and analytical instruments.</figcaption>
+            </figure>
+            <figure class="lab-gallery__item">
+              <img
+                src="assets/projects/acs-fall-2025-team.jpeg"
+                alt="Chemistry researchers at the ACS Fall 2025 meeting in Washington, DC"
+                width="665"
+                height="1182"
+                loading="lazy"
+              />
+              <figcaption>With colleagues at ACS Fall 2025 in Washington, DC.</figcaption>
+            </figure>
           </div>
         </section>
       </div>

@@ -56,6 +56,9 @@ const routeToView = {
   patents: "publications",
   projects: "projects",
   research: "projects",
+  "featured-project": "projects",
+  "in-the-lab": "projects",
+  "lab-video": "projects",
 };
 
 function scrollToPageContent(behavior = "auto") {
